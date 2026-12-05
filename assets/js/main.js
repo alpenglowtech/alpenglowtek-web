@@ -69,10 +69,8 @@
           </div>
           <div class="dd-col">
             <span class="dropdown-col-title">${t.appsTitle}</span>
-            <a href="${root}${lang}/solutions/asic/anix/apps-wearables.html" class="dropdown-item">${t.app_wearables}</a>
-            <a href="${root}${lang}/solutions/asic/anix/apps-industrial-vision.html" class="dropdown-item">${t.app_vision}</a>
-            <a href="${root}${lang}/solutions/asic/anix/apps-drones.html" class="dropdown-item">${t.app_drones}</a>
-            <a href="${root}${lang}/solutions/asic/anix/apps-robotics.html" class="dropdown-item">${t.app_robotics}</a>
+            <a href="${root}${lang}/solutions/asic/anix/apps-audio.html" class="dropdown-item">${t.app_audio}</a>
+            <a href="${root}${lang}/solutions/asic/anix/apps-vision.html" class="dropdown-item">${t.app_vision}</a>
           </div>
         </div>
       </div>
@@ -83,7 +81,7 @@
         <div class="dropdown dropdown-mega">
           <div class="dd-col">
             <span class="dropdown-col-title">${t.chipColTitle}</span>
-            <a href="${root}${lang}/solutions/asic/custom-asic.html" class="dropdown-item">${t.chipService}</a>
+            <a href="${root}${lang}/solutions/asic/ai-chip-service.html" class="dropdown-item">${t.chipService}</a>
             <a href="${root}${lang}/solutions/asic/anix/tech.html#model-services" class="dropdown-item">${t.modelService}</a>
           </div>
           <div class="dd-col">
@@ -172,16 +170,14 @@
         <span style="display:block; padding:0.5rem 0.75rem; font-size:0.83rem; color:#556; cursor:default;">${t.anixTitle}</span>
         <a href="${root}${lang}/solutions/asic/anix/tech.html" class="mobile-sub-item">${t.anixTech}</a>
         <span class="mobile-sub-cat">${t.appsTitle}</span>
-        <a href="${root}${lang}/solutions/asic/anix/apps-wearables.html" class="mobile-sub-item">${t.app_wearables}</a>
-        <a href="${root}${lang}/solutions/asic/anix/apps-industrial-vision.html" class="mobile-sub-item">${t.app_vision}</a>
-        <a href="${root}${lang}/solutions/asic/anix/apps-drones.html" class="mobile-sub-item">${t.app_drones}</a>
-        <a href="${root}${lang}/solutions/asic/anix/apps-robotics.html" class="mobile-sub-item">${t.app_robotics}</a>
+        <a href="${root}${lang}/solutions/asic/anix/apps-audio.html" class="mobile-sub-item">${t.app_audio}</a>
+        <a href="${root}${lang}/solutions/asic/anix/apps-vision.html" class="mobile-sub-item">${t.app_vision}</a>
       </div>
 
       <a href="javascript:void(0);" class="mobile-nav-link">${t.services}</a>
       <div class="mobile-sub">
         <span class="mobile-sub-cat">${t.chipColTitle}</span>
-        <a href="${root}${lang}/solutions/asic/custom-asic.html" class="mobile-sub-item">↳ ${t.chipService}</a>
+        <a href="${root}${lang}/solutions/asic/ai-chip-service.html" class="mobile-sub-item">↳ ${t.chipService}</a>
         <a href="${root}${lang}/solutions/asic/anix/tech.html#model-services" class="mobile-sub-item">↳ ${t.modelService}</a>
         <span class="mobile-sub-cat">FPGA</span>
         <a href="${root}${lang}/solutions/fpga/design-service.html" class="mobile-sub-item">↳ ${t.fpgaService}</a>
@@ -210,8 +206,8 @@
     zh: { 
       solutions: '技術突破', services: '服務項目', company: '公司簡介', news: '最新消息', careers: '加入臻至', contact: '聯絡我們',
       anixTech: '↳ 技術介紹',
-      appsTitle: '應用場景', app_wearables: '↳ 智慧眼鏡與穿戴裝置', app_vision: '↳ 工業視覺', app_drones: '↳ 自主無人機', app_robotics: '↳ 機器人', chipColTitle: 'AI 晶片', chipService: '超低功耗 AI 晶片服務', modelService: 'AI 模型服務',
-      customAsic: '客製化 ASIC', fpgaService: 'FPGA 設計服務',
+      appsTitle: '應用場景', app_audio: '↳ 聲音 AI', app_vision: '↳ 視覺 AI', chipColTitle: 'AI 晶片', chipService: '超低功耗 AI 晶片服務', modelService: 'AI 模型服務',
+      fpgaService: 'FPGA 設計服務',
       about: '關於', aboutUs: '關於我們', team: '核心成員', brandStory: '品牌故事',
       devNews: '發展動態', events: '最新活動', resources: '資源下載',
       anixTitle: 'ANIX — 超低功耗 AI 處理器',
@@ -225,8 +221,8 @@
     en: { 
       solutions: 'Solutions', services: 'Services', company: 'Company', news: 'News', careers: 'Careers', contact: 'Contact',
       anixTech: '↳ Tech Overview',
-      appsTitle: 'Applications', app_wearables: '↳ Smart Glasses & Wearables', app_vision: '↳ Industrial Vision', app_drones: '↳ Autonomous Drones', app_robotics: '↳ Robotics', chipColTitle: 'AI Silicon', chipService: 'Ultra-Low-Power AI Chip Services', modelService: 'AI Model Services',
-      customAsic: 'Custom ASIC', fpgaService: 'FPGA Design Services',
+      appsTitle: 'Applications', app_audio: '↳ Audio AI', app_vision: '↳ Vision AI', chipColTitle: 'AI Silicon', chipService: 'Ultra-Low-Power AI Chip Services', modelService: 'AI Model Services',
+      fpgaService: 'FPGA Design Services',
       about: 'About', aboutUs: 'About Us', team: 'Our Team', brandStory: 'Brand Story',
       devNews: 'Development Updates', events: 'Latest Events', resources: 'Resources',
       anixTitle: 'ANIX — Ultra-Low Power AI Processor',
@@ -240,8 +236,8 @@
     ja: { 
       solutions: 'ソリューション', services: 'サービス', company: '会社概要', news: 'ニュース', careers: '採用情報', contact: 'お問い合わせ',
       anixTech: '↳ 技術紹介',
-      appsTitle: 'アプリケーション', app_wearables: '↳ スマートグラス・ウェアラブル', app_vision: '↳ 産業用ビジョン', app_drones: '↳ 自律型ドローン', app_robotics: '↳ ロボティクス', chipColTitle: 'AIチップ', chipService: '超低消費電力AIチップサービス', modelService: 'AIモデルサービス',
-      customAsic: 'カスタム ASIC', fpgaService: 'FPGA 設計サービス',
+      appsTitle: 'アプリケーション', app_audio: '↳ 音声・音響 AI', app_vision: '↳ ビジョン AI', chipColTitle: 'AIチップ', chipService: '超低消費電力AIチップサービス', modelService: 'AIモデルサービス',
+      fpgaService: 'FPGA 設計サービス',
       about: 'アバウト', aboutUs: '私たちについて', team: 'コアメンバー', brandStory: 'ブランドストーリー',
       devNews: '発展動向', events: '最新イベント', resources: 'リソース',
       anixTitle: 'ANIX — 超低消費電力 AI プロセッサ',
@@ -285,7 +281,7 @@
             <div class="footer-links">
                 <a href="${root}${lang}/solutions/asic/edge-ai-soc-platform.html" class="footer-link">${t.edgeAiPlatform}</a>
                 <a href="${root}${lang}/solutions/asic/anix/tech.html" class="footer-link">${t.anixTitle}</a>
-                <a href="${root}${lang}/solutions/asic/custom-asic.html" class="footer-link">${t.customAsic}</a>
+                <a href="${root}${lang}/solutions/asic/ai-chip-service.html" class="footer-link">${t.chipService}</a>
                 <a href="${root}${lang}/solutions/fpga/design-service.html" class="footer-link">${t.fpgaService}</a>
             </div>
         </div>

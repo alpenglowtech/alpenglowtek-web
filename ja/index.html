@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="../favicon.png" type="image/png">
     <title>ホーム | Alpenglow Tek</title>
-    <meta name="description" content="Alpenglow Tek — エッジインテリジェンスの物理的限界を再定義する。超低消費電力AIプロセッサ、カスタムASIC/SoCを設計し、FPGAプロトタイピングでコンセプトから量産までを加速します。">
+    <meta name="description" content="Alpenglow Tek — エッジインテリジェンスの物理的限界を再定義する。超低消費電力AIチップサービスとAIモデルサービスを提供し、FPGAプロトタイピングでコンセプトから量産までを加速します。">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
     <style>
         /* ── Reset & Base ── */
@@ -270,11 +270,6 @@
             transition: opacity 1.6s ease;
         }
         .hero-bg-slide.active { opacity: 1; }
-        .hero-bg-slide.hero-bg-meettaipei {
-            background-image:
-                linear-gradient(135deg, rgba(4,18,42,0.55) 0%, rgba(4,18,42,0.15) 55%, rgba(4,18,42,0.35) 100%),
-                url('../assets/img/meettaipei-2026-bg.jpg');
-        }
         /* Dark gradient overlay — keeps image visible, adds legibility for light text */
         .hero-overlay {
             position: absolute;
@@ -673,7 +668,7 @@
         }
         .app-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 1.75rem;
         }
         /* Beachhead market */
@@ -707,10 +702,7 @@
         .focus-icon svg { width: 24px; height: 24px; }
         .focus-item h3 { font-size: 1.1rem; font-weight: 800; color: #061a3a; margin: 0 0 0.2rem; }
         .focus-item p { font-size: 0.85rem; color: #5a6a90; margin: 0; letter-spacing: 0.03em; }
-        @media (max-width: 1100px) {
-            .app-grid { grid-template-columns: repeat(2, 1fr); }
-        }
-        @media (max-width: 640px) {
+                @media (max-width: 640px) {
             .app-grid { grid-template-columns: 1fr; }
             .focus-grid { grid-template-columns: 1fr; }
             .focus-section { padding: 4rem 1.25rem; }
@@ -1210,10 +1202,8 @@
                         </div>
                         <div class="dd-col">
                             <span class="dd-col-title">アプリケーション</span>
-                            <a href="solutions/asic/anix/apps-wearables.html" class="dropdown-item">↳ スマートグラス・ウェアラブル</a>
-                            <a href="solutions/asic/anix/apps-industrial-vision.html" class="dropdown-item">↳ 産業用ビジョン</a>
-                            <a href="solutions/asic/anix/apps-drones.html" class="dropdown-item">↳ 自律型ドローン</a>
-                            <a href="solutions/asic/anix/apps-robotics.html" class="dropdown-item">↳ ロボティクス</a>
+                            <a href="solutions/asic/anix/apps-audio.html" class="dropdown-item">↳ 音声・音響 AI</a>
+                            <a href="solutions/asic/anix/apps-vision.html" class="dropdown-item">↳ ビジョン AI</a>
                         </div>
                     </div>
                 </div>
@@ -1224,7 +1214,7 @@
                     <div class="dropdown dropdown-mega">
                         <div class="dd-col">
                             <span class="dd-col-title">AIチップ</span>
-                            <a href="solutions/asic/custom-asic.html" class="dropdown-item">超低消費電力AIチップサービス</a>
+                            <a href="solutions/asic/ai-chip-service.html" class="dropdown-item">超低消費電力AIチップサービス</a>
                             <a href="solutions/asic/anix/tech.html#model-services" class="dropdown-item">AIモデルサービス</a>
                         </div>
                         <div class="dd-col">
@@ -1279,15 +1269,13 @@
             <span style="display:block; padding:0.5rem 0.75rem; font-size:0.83rem; color:#556; cursor:default;">ANIX — 超低消費電力 AI プロセッサ</span>
             <a href="solutions/asic/anix/tech.html">↳ 技術紹介</a>
             <span style="display:block; padding:0.5rem 0.75rem; font-size:0.68rem; font-weight:700; letter-spacing:.05em; color:#8899bb;">アプリケーション</span>
-            <a href="solutions/asic/anix/apps-wearables.html">↳ スマートグラス・ウェアラブル</a>
-            <a href="solutions/asic/anix/apps-industrial-vision.html">↳ 産業用ビジョン</a>
-            <a href="solutions/asic/anix/apps-drones.html">↳ 自律型ドローン</a>
-            <a href="solutions/asic/anix/apps-robotics.html">↳ ロボティクス</a>
+            <a href="solutions/asic/anix/apps-audio.html">↳ 音声・音響 AI</a>
+            <a href="solutions/asic/anix/apps-vision.html">↳ ビジョン AI</a>
         </div>
         <a href="javascript:void(0);" class="m-nav-link">サービス</a>
         <div class="m-sub">
             <span style="display:block; padding:0.5rem 0.75rem; font-size:0.68rem; font-weight:700; letter-spacing:.05em; color:#8899bb;">AIチップ</span>
-            <a href="solutions/asic/custom-asic.html">↳ 超低消費電力AIチップサービス</a>
+            <a href="solutions/asic/ai-chip-service.html">↳ 超低消費電力AIチップサービス</a>
             <a href="solutions/asic/anix/tech.html#model-services">↳ AIモデルサービス</a>
             <span style="display:block; padding:0.5rem 0.75rem; font-size:0.68rem; font-weight:700; letter-spacing:.05em; color:#8899bb;">FPGA</span>
             <a href="solutions/fpga/design-service.html">↳ FPGA 設計サービス</a>
@@ -1304,7 +1292,6 @@
     <section class="hero" id="hero">
         <div class="hero-bg" id="heroBg">
             <div class="hero-bg-slide active" style="background-image:url('../assets/img/hero_anix_chip.jpg');"></div>
-            <div class="hero-bg-slide hero-bg-meettaipei"></div>
         </div>
         <div class="hero-overlay"></div>
 
@@ -1313,18 +1300,6 @@
                 <h1><em>ANIX</em></h1>
                 <p class="hero-sub">
                     超低消費電力・超低遅延の推論コアが、次世代AIアプリケーションの境界を再定義する
-                </p>
-                <div class="hero-cta"></div>
-            </div>
-            <div class="hero-slide-text">
-                <div class="hero-label">Meet Taipei 2026 出展</div>
-                <div class="hero-partner-badge"><img src="../assets/img/meettaipei-2026-logo.svg" alt="Meet Startups" style="height:40px;"></div>
-                <h1>Meet <em>Taipei</em> 2026</h1>
-                <p class="hero-sub">
-                    臻至科技（Alpenglow Tek）が Meet Taipei 創新創業嘉年華で超低消費電力AI推論技術「ANIX」を出展
-                </p>
-                <p class="hero-meta">
-                    11/19–11/21<span>|</span>台北花博公園・争艶館
                 </p>
                 <div class="hero-cta"></div>
             </div>
@@ -1458,33 +1433,19 @@
             <p class="app-lead">今日のウェアラブルから、明日のAIネイティブデバイスへ。</p>
 
             <div class="app-grid">
-                <a class="app-card" href="solutions/asic/anix/apps-wearables.html">
+                <a class="app-card" href="solutions/asic/anix/apps-audio.html">
                     <div class="app-card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="14" r="3.5"/><circle cx="17.5" cy="14" r="3.5"/><path d="M10 14h4M3 14l2-6h3M21 14l-2-6h-3"/></svg>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg>
                     </div>
-                    <h3>スマートグラス・ウェアラブル</h3>
-                    <p>スマートグラスから完全ワイヤレスイヤホンまで、ANIXは限られたバッテリーと実装面積の中で、常時動作する音声・視覚インテリジェンスを実現します。</p>
+                    <h3>音声・音響 AI</h3>
+                    <p>音声認識、リアルタイム翻訳、音声インタラクション、音響異常検知をミリワット級の消費電力で常時動作。AI ボイスピン、スマートコックピット、産業用センサー、ロボットに。</p>
                 </a>
-                <a class="app-card" href="solutions/asic/anix/apps-industrial-vision.html">
+                <a class="app-card" href="solutions/asic/anix/apps-vision.html">
                     <div class="app-card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 10l5-2v8l-5-2"/><circle cx="9.5" cy="12" r="2.5"/></svg>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
                     </div>
-                    <h3>産業用ビジョン</h3>
-                    <p>インライン検査や異常検知の現場で、ANIXはエッジ側でのリアルタイム推論を提供し、ダウンタイムのリスクを低減しセンサーノードの運用寿命を延ばします。</p>
-                </a>
-                <a class="app-card" href="solutions/asic/anix/apps-drones.html">
-                    <div class="app-card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="5" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><rect x="9" y="9" width="6" height="6" rx="1.5"/><path d="M7 7l2 2M17 7l-2 2M7 17l2-2M17 17l-2-2"/></svg>
-                    </div>
-                    <h3>自律型ドローン</h3>
-                    <p>重量と電力の両方に制約のある飛行プラットフォームで、ANIXはミリワット級の消費電力でリアルタイムの知覚・認識を実現し、ミッションの航続時間を延ばします。</p>
-                </a>
-                <a class="app-card" href="solutions/asic/anix/apps-robotics.html">
-                    <div class="app-card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="2"/><circle cx="9.5" cy="13" r="1.2" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13" r="1.2" fill="currentColor" stroke="none"/><path d="M12 8V5M10.5 3.5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 0 0-3 0M2 12v4M22 12v4M9 16.5h6"/></svg>
-                    </div>
-                    <h3>ロボティクス</h3>
-                    <p>センサーフュージョンから音声インタラクションまで、ANIXは次世代のAIネイティブロボットに低消費電力・低遅延のオンデバイス知能を提供します。</p>
+                    <h3>ビジョン AI</h3>
+                    <p>画像認識、物体検出、視覚認識をデバイス上でリアルタイムに処理。スマートグラス、産業用検査、ドローン、ロボットに。</p>
                 </a>
             </a>
         </div>
@@ -1638,7 +1599,7 @@
                 <p class="footer-col-title">ソリューション</p>
                 <div class="footer-links">
                     <a href="solutions/asic/anix/tech.html">ANIX超低消費電力AIプロセッサ</a>
-                    <a href="solutions/asic/custom-asic.html">カスタム ASIC</a>
+                    <a href="solutions/asic/ai-chip-service.html">超低消費電力AIチップサービス</a>
                     <a href="solutions/fpga/design-service.html">FPGA 設計サービス</a>
                 </div>
             </div>
@@ -1708,7 +1669,7 @@
             const textSlides = document.querySelectorAll('#heroContent .hero-slide-text');
             const prevBtn = document.getElementById('heroPrev');
             const nextBtn = document.getElementById('heroNext');
-            if (bgSlides.length < 2) return;
+            if (bgSlides.length < 2) { if (prevBtn) prevBtn.style.display = 'none'; if (nextBtn) nextBtn.style.display = 'none'; return; }
             let heroSlideIndex = 0;
             let heroTimer;
 
