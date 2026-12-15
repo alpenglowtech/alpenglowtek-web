@@ -416,6 +416,20 @@
                 font-size: 2.5rem;
             }
         }
+
+        /* Leadership cards */
+        .leader-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; max-width: 1280px; margin: 0 auto; }
+        .leader-grid .partner-card { max-width: none; min-width: 0; }
+        .leader-grid .partner-img-wrapper { background: linear-gradient(160deg, rgba(255,255,255,0.10), rgba(255,255,255,0.02)); display: flex; align-items: center; justify-content: center; }
+        .leader-grid .partner-img-wrapper img { width: 82%; height: 82%; object-fit: contain; object-position: center; }
+        .leader-focus { font-size: 0.85rem; color: rgba(255,255,255,0.65); margin: -0.9rem 0 1rem; letter-spacing: 0.04em; }
+        .leader-bg { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.12); }
+        .leader-bg-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; color: var(--cyan); margin-bottom: 0.6rem; }
+        .leader-bg-row { display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; color: rgba(255,255,255,0.88); margin-bottom: 0.45rem; }
+        .leader-logo { width: 54px; height: 28px; flex-shrink: 0; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 3px 5px; }
+        .leader-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        @media (max-width: 1100px) { .leader-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .leader-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -485,84 +499,77 @@
 <div class="team-partners-overlay"></div>
 <div class="team-partners-inner">
 <div class="team-partners-header fade-up">
-<h2>コアパートナー</h2>
+<h2>経営チーム</h2>
 </div>
-<div class="partners-grid-layout">
-<!-- Row 1: Mark, Doman, Phyllis -->
-<div class="partner-row">
-<!-- Mark -->
-<div class="partner-card fade-up fade-up-delay-1">
-<div class="partner-img-wrapper">
-<img alt="Mark Chen" src="../../image/team/Mark2.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Mark Chen</div>
-<div class="partner-title">最高経営責任者</div>
-<div class="partner-desc">
-                                    ディープな業界をリードするIC設計会社、複数のIC設計会社およびトップフォーラムで発表された論文をホールドちます。ハードウェアアクセラレーションとグループみ込みシステム設計に心力し、ハードウェアアクセラレーション分野におけるチームの継続の革新と最適化をリードしています。
-                                </div>
-</div>
-</div>
-<!-- Doman -->
-<div class="partner-card fade-up fade-up-delay-2">
-<div class="partner-img-wrapper">
-<img alt="Doman Wu" src="../../image/team/Doman4.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Doman Wu</div>
-<div class="partner-title">シリコンエンジニアリングマネージャー <br/> Silicon Engineering Manager</div>
-<div class="partner-desc">
-                                    システム パフォーマンスの最適化とメンテナンスに重点を置き、ASIC システムの設計と実装を支援して、ハードウェア レベルでの製品の安定性、高効率、全体的な統合品質を確保します。
-                                </div>
-</div>
-</div>
-<!-- Phyllis -->
-<div class="partner-card fade-up fade-up-delay-3">
-<div class="partner-img-wrapper">
-<img alt="Phyllis Huang" src="../../image/team/Phyllis.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Phyllis Huang</div>
-<div class="partner-title">最高執行責任者 COO</div>
-<div class="partner-desc">
-                                    会社の運営と事業開発を統括し、顧客関係、チップ開発協業、技術サービス契約の交渉を担当。産官学連携と戦略的パートナーシップの推進も担います。
-                                </div>
-</div>
-</div>
-</div>
-<!-- Row 2: Ken, Joey -->
-<div class="partner-row">
-<!-- Ken -->
-<div class="partner-card fade-up fade-up-delay-1">
-<div class="partner-img-wrapper">
-<img alt="Ken Chen" src="../../image/team/Ken.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Ken Chen</div>
-<div class="partner-title">システム＆プラットフォームマネージャー <br/> Systems &amp; Platform Manager</div>
-<div class="partner-desc">
-                                    20 年以上の業界製品経験を持つ彼は、IC 設計の分野で会社の革新的な開発を主導し、ハイパフォーマンス コンピューティングおよび専用ハードウェア アクセラレーション システムにおける会社のレイアウトを推進することに重点を置いています。
-                                </div>
-</div>
-</div>
-<!-- Joey -->
-<div class="partner-card fade-up fade-up-delay-2">
-<div class="partner-img-wrapper">
-<img alt="Joey Chen" src="../../image/team/Joey2.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Joey Chen</div>
-<div class="partner-title">マーケットマネージャー</div>
-<div class="partner-desc">
-                                    市場動向、業界動向、競合動向の分析、調査結果に基づく戦略の提案を担当 ビジネス、投資評価、共同取り組み、事業開発、関係に関する意思決定プロセスへの参加。
-                                </div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-</main>
+<div class="leader-grid">
+                    <div class="partner-card fade-up fade-up-delay-1">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-mark.png" alt="Mark Chen">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Mark Chen</div>
+                            <div class="partner-title">最高経営責任者 CEO</div>
+                            <div class="leader-focus">AI チップエキスパート</div>
+                            <div class="partner-desc">業界での豊富な IC 設計プロジェクト経験、複数のハードウェアアクセラレータ特許とトップ学会での論文を持ち、ANIX 超低消費電力 AI チップの開発と全社戦略を率いています。</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">経歴</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/novatek.png" alt="Novatek（聯詠科技）"></span>前職 Novatek（聯詠科技）</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="国立台湾大学"></span>国立台湾大学</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partner-card fade-up fade-up-delay-2">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-jace.png" alt="Jace Liu">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Jace Liu</div>
+                            <div class="partner-title">最高技術責任者 CTO</div>
+                            <div class="leader-focus">AI チップ／コンパイラ</div>
+                            <div class="partner-desc">AI チップアーキテクチャとコンパイラ開発を専門とし、ANIX のハードウェア／ソフトウェア統合と AI モデル展開ツールチェーンを担当しています。</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">経歴</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/mediatek.png" alt="MediaTek（聯発科技）"></span>前職 MediaTek（聯発科技）</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="国立台湾大学"></span>国立台湾大学</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partner-card fade-up fade-up-delay-3">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-phyllis.png" alt="Phyllis Huang">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Phyllis Huang</div>
+                            <div class="partner-title">最高執行責任者 COO</div>
+                            <div class="leader-focus">オペレーション</div>
+                            <div class="partner-desc">会社の運営と事業開発を統括し、顧客関係、チップ開発協業、技術サービス契約を担当。産官学連携と戦略的パートナーシップも推進しています。</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">経歴</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/asus.png" alt="ASUS（華碩電脳）"></span>前職 ASUS（華碩電脳）</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="国立台湾大学"></span>国立台湾大学</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partner-card fade-up fade-up-delay-1">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-yang.png" alt="Yang Tsai">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Yang Tsai</div>
+                            <div class="partner-title">技術担当副社長 VP of Tech.</div>
+                            <div class="leader-focus">SoC 設計</div>
+                            <div class="partner-desc">SoC システム設計と統合を専門とし、チップアーキテクチャの実装とシステム検証を担当しています。</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">経歴</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/huld.png" alt="Huld"></span>前職 Huld</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="国立台湾大学"></span>国立台湾大学</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 <!-- Footer (injected by main.js) -->
 <div id="site-footer"></div>
 <script src="../../assets/js/main.js"></script>

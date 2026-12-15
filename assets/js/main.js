@@ -97,6 +97,7 @@
         <div class="dropdown">
           <span class="dropdown-cat">${t.about}</span>
           <a href="${root}${lang}/company/about.html" class="dropdown-item">${t.aboutUs}</a>
+          <a href="${root}${lang}/company/team.html" class="dropdown-item">${t.team}</a>
           <a href="${root}${lang}/company/brand-story.html" class="dropdown-item">${t.brandStory}</a>
         </div>
       </div>
@@ -186,6 +187,7 @@
       <a href="javascript:void(0);" class="mobile-nav-link">${t.company}</a>
       <div class="mobile-sub">
         <a href="${root}${lang}/company/about.html" class="mobile-sub-item">↳ ${t.aboutUs}</a>
+        <a href="${root}${lang}/company/team.html" class="mobile-sub-item">↳ ${t.team}</a>
         <a href="${root}${lang}/company/brand-story.html" class="mobile-sub-item">↳ ${t.brandStory}</a>
       </div>
 
@@ -208,7 +210,7 @@
       anixTech: '↳ 技術介紹',
       appsTitle: '應用場景', app_audio: '↳ 聲音 AI', app_vision: '↳ 視覺 AI', chipColTitle: 'AI 晶片', chipService: '超低功耗 AI 晶片服務', modelService: 'AI 模型服務',
       fpgaService: 'FPGA 設計服務',
-      about: '關於', aboutUs: '關於我們', team: '核心成員', brandStory: '品牌故事',
+      about: '關於', aboutUs: '關於我們', team: '核心團隊', brandStory: '品牌故事',
       devNews: '發展動態', events: '最新活動', resources: '資源下載',
       anixTitle: 'ANIX — 超低功耗 AI 處理器',
       edgeAiPlatform: '超低功耗邊緣 AI SoC 整合平台',
@@ -238,7 +240,7 @@
       anixTech: '↳ 技術紹介',
       appsTitle: 'アプリケーション', app_audio: '↳ 音声・音響 AI', app_vision: '↳ ビジョン AI', chipColTitle: 'AIチップ', chipService: '超低消費電力AIチップサービス', modelService: 'AIモデルサービス',
       fpgaService: 'FPGA 設計サービス',
-      about: 'アバウト', aboutUs: '私たちについて', team: 'コアメンバー', brandStory: 'ブランドストーリー',
+      about: 'アバウト', aboutUs: '私たちについて', team: '経営チーム', brandStory: 'ブランドストーリー',
       devNews: '発展動向', events: '最新イベント', resources: 'リソース',
       anixTitle: 'ANIX — 超低消費電力 AI プロセッサ',
       edgeAiPlatform: '超低消費電力エッジ AI SoC 統合プラットフォーム',
@@ -291,6 +293,7 @@
             <p class="footer-col-title">${t.company}</p>
             <div class="footer-links">
                 <a href="${root}${lang}/company/about.html" class="footer-link">${t.aboutUs}</a>
+                <a href="${root}${lang}/company/team.html" class="footer-link">${t.team}</a>
                 <a href="${root}${lang}/company/brand-story.html" class="footer-link">${t.brandStory}</a>
                 <a href="${root}${lang}/news/index.html" class="footer-link">${t.devNews}</a>
             </div>

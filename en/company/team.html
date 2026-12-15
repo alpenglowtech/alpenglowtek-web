@@ -416,6 +416,20 @@
                 font-size: 2.5rem;
             }
         }
+
+        /* Leadership cards */
+        .leader-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.75rem; max-width: 1280px; margin: 0 auto; }
+        .leader-grid .partner-card { max-width: none; min-width: 0; }
+        .leader-grid .partner-img-wrapper { background: linear-gradient(160deg, rgba(255,255,255,0.10), rgba(255,255,255,0.02)); display: flex; align-items: center; justify-content: center; }
+        .leader-grid .partner-img-wrapper img { width: 82%; height: 82%; object-fit: contain; object-position: center; }
+        .leader-focus { font-size: 0.85rem; color: rgba(255,255,255,0.65); margin: -0.9rem 0 1rem; letter-spacing: 0.04em; }
+        .leader-bg { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.12); }
+        .leader-bg-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; color: var(--cyan); margin-bottom: 0.6rem; }
+        .leader-bg-row { display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; color: rgba(255,255,255,0.88); margin-bottom: 0.45rem; }
+        .leader-logo { width: 54px; height: 28px; flex-shrink: 0; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 3px 5px; }
+        .leader-logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        @media (max-width: 1100px) { .leader-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .leader-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -484,84 +498,77 @@
 <div class="team-partners-overlay"></div>
 <div class="team-partners-inner">
 <div class="team-partners-header fade-up">
-<h2>Core Partners</h2>
+<h2>Leadership Team</h2>
 </div>
-<div class="partners-grid-layout">
-<!-- Row 1: Mark, Doman, Phyllis -->
-<div class="partner-row">
-<!-- Mark -->
-<div class="partner-card fade-up fade-up-delay-1">
-<div class="partner-img-wrapper">
-<img alt="Mark Chen" src="../../image/team/Mark2.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Mark Chen</div>
-<div class="partner-title">CEO</div>
-<div class="partner-desc">
-                                    Possesses profound industry IC design project experience, multiple hardware accelerator patents, and top forum published papers. Focuses on hardware acceleration and embedded system design, leading the team in continuous innovation and optimization in the hardware acceleration field.
-                                </div>
-</div>
-</div>
-<!-- Doman -->
-<div class="partner-card fade-up fade-up-delay-2">
-<div class="partner-img-wrapper">
-<img alt="Doman Wu" src="../../image/team/Doman4.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Doman Wu</div>
-<div class="partner-title">Silicon Engineering Manager <br/> Silicon Engineering Manager</div>
-<div class="partner-desc">
-                                    Focus on system performance optimization and maintenance, and assist in the design and implementation of ASIC Solutions to ensure product stability, high performance and overall integration quality at the hardware level.
-                                </div>
-</div>
-</div>
-<!-- Phyllis -->
-<div class="partner-card fade-up fade-up-delay-3">
-<div class="partner-img-wrapper">
-<img alt="Phyllis Huang" src="../../image/team/Phyllis.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Phyllis Huang</div>
-<div class="partner-title">Chief Operating Officer (COO)</div>
-<div class="partner-desc">
-                                    Leads company operations and business development, overseeing customer relationships, chip development partnerships and technical service contract negotiations, and driving industry-academia collaboration and strategic partnerships.
-                                </div>
-</div>
-</div>
-</div>
-<!-- Row 2: Ken, Joey -->
-<div class="partner-row">
-<!-- Ken -->
-<div class="partner-card fade-up fade-up-delay-1">
-<div class="partner-img-wrapper">
-<img alt="Ken Chen" src="../../image/team/Ken.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Ken Chen</div>
-<div class="partner-title">Systems &amp; Platform Manager <br/> Systems &amp; Platform Manager</div>
-<div class="partner-desc">
-                                    With more than 20 years of product experience in the industry, he focuses on leading the company's innovative development in the field of IC design and promoting the company's layout in high-performance computing and dedicated hardware acceleration solutions.
-                                </div>
-</div>
-</div>
-<!-- Joey -->
-<div class="partner-card fade-up fade-up-delay-2">
-<div class="partner-img-wrapper">
-<img alt="Joey Chen" src="../../image/team/Joey2.png"/>
-</div>
-<div class="partner-info">
-<div class="partner-name">Joey Chen</div>
-<div class="partner-title">Market Manager</div>
-<div class="partner-desc">
-                                    Responsible for analyzing market data, industry trends, and competitor dynamics, proposing strategic recommendations based on research results, and participating in investment evaluation, cooperation negotiations, business development, and related business decisions.
-                                </div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-</main>
+<div class="leader-grid">
+                    <div class="partner-card fade-up fade-up-delay-1">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-mark.png" alt="Mark Chen">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Mark Chen</div>
+                            <div class="partner-title">Chief Executive Officer (CEO)</div>
+                            <div class="leader-focus">AI Chip Expert</div>
+                            <div class="partner-desc">Brings deep industry IC design experience, multiple hardware accelerator patents and papers at top venues, and leads ANIX ultra-low-power AI chip development and company strategy.</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">Background</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/novatek.png" alt="Novatek"></span>Formerly at Novatek</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="National Taiwan University"></span>National Taiwan University</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partner-card fade-up fade-up-delay-2">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-jace.png" alt="Jace Liu">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Jace Liu</div>
+                            <div class="partner-title">Chief Technology Officer (CTO)</div>
+                            <div class="leader-focus">AI Chip / Compiler</div>
+                            <div class="partner-desc">Specializes in AI chip architecture and compiler development, leading ANIX hardware/software integration and the AI model deployment toolchain.</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">Background</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/mediatek.png" alt="MediaTek"></span>Formerly at MediaTek</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="National Taiwan University"></span>National Taiwan University</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partner-card fade-up fade-up-delay-3">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-phyllis.png" alt="Phyllis Huang">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Phyllis Huang</div>
+                            <div class="partner-title">Chief Operating Officer (COO)</div>
+                            <div class="leader-focus">Operations</div>
+                            <div class="partner-desc">Leads operations and business development, overseeing customer relationships, chip development partnerships and service contracts, and driving industry-academia and strategic partnerships.</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">Background</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/asus.png" alt="ASUS"></span>Formerly at ASUS</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="National Taiwan University"></span>National Taiwan University</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="partner-card fade-up fade-up-delay-1">
+                        <div class="partner-img-wrapper">
+                            <img src="../../image/team/leader-yang.png" alt="Yang Tsai">
+                        </div>
+                        <div class="partner-info">
+                            <div class="partner-name">Yang Tsai</div>
+                            <div class="partner-title">VP of Technology</div>
+                            <div class="leader-focus">SoC Design</div>
+                            <div class="partner-desc">Specializes in SoC system design and integration, leading chip architecture implementation and system verification.</div>
+                            <div class="leader-bg">
+                                <div class="leader-bg-label">Background</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/huld.png" alt="Huld"></span>Formerly at Huld</div>
+                                <div class="leader-bg-row"><span class="leader-logo"><img src="../../assets/img/logos/ntu.png" alt="National Taiwan University"></span>National Taiwan University</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 <!-- Footer (injected by main.js) -->
 <div id="site-footer"></div>
 <script src="../../assets/js/main.js"></script>
