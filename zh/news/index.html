@@ -121,6 +121,8 @@
             background-color: #f8fbff;
         }
 
+        .news-section.pinned-section { padding: 4rem 2rem 5rem; }
+
         .news-grid {
             max-width: 1200px;
             margin: 0 auto;
@@ -132,7 +134,7 @@
         /* 置頂新聞卡片 (pinned) */
         .news-card.pinned { grid-column: 1 / -1; flex-direction: row; border: 1px solid rgba(47, 232, 250, 0.45); }
         .news-card.pinned .card-img-wrap { width: 55%; flex-shrink: 0; aspect-ratio: 16/9; }
-        .news-card.pinned .card-title { font-size: 1.6rem; -webkit-line-clamp: 3; }
+        .news-card.pinned .card-title { font-size: 1.6rem; -webkit-line-clamp: 4; }
         .pin-badge {
             display: inline-flex; align-items: center; gap: 0.45rem; width: fit-content;
             font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
@@ -580,6 +582,29 @@
             </div>
         </section>
 
+        <!-- ========== PINNED NEWS ========== -->
+        <section class="news-section pinned-section">
+            <div class="news-grid">
+                <!-- 卡片：Creationline 共同技術評價 -->
+                <a href="https://prtimes.com/main/html/rd/p/000000115.000003070.html" target="_blank" class="news-card pinned fade-up">
+                    <div class="card-img-wrap">
+                        <img src="../../assets/img/news-creationline-2026.png" alt="臻至科技與日本 Creationline、台灣 SMANEX 啟動共同技術評估，以邊緣 AI 實現製造設備預知保養">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="card-date">2026/12/23</span>
+                            <span class="card-source">source: PR TIMES</span>
+                        </div>
+                        <span class="pin-badge"><i class="fas fa-thumbtack"></i> 置頂・商務合作</span>
+                        <h3 class="card-title">臻至科技與日本 Creationline、台灣 SMANEX 啟動共同技術評估，以邊緣 AI 實現製造設備預知保養</h3>
+                        <div class="card-cta">
+                            Read More <span>→</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
         <!-- ========== AWARDS ========== -->
         <section class="awards-section">
             <div class="awards-bg-glow"></div>
@@ -705,24 +730,6 @@
         <!-- ========== NEWS GRID ========== -->
         <section class="news-section">
             <div class="news-grid">
-
-                <!-- 卡片：Creationline 共同技術評價 -->
-                <a href="https://prtimes.com/main/html/rd/p/000000115.000003070.html" target="_blank" class="news-card pinned fade-up">
-                    <div class="card-img-wrap">
-                        <img src="../../assets/img/news-creationline-2026.png" alt="臻至科技與日本 Creationline、台灣 SMANEX 啟動共同技術評估，以邊緣 AI 實現製造設備預知保養">
-                    </div>
-                    <div class="card-content">
-                        <div class="card-meta">
-                            <span class="card-date">2026/12/23</span>
-                            <span class="card-source">source: PR TIMES</span>
-                        </div>
-                        <span class="pin-badge"><i class="fas fa-thumbtack"></i> 置頂・商務合作</span>
-                        <h3 class="card-title">臻至科技與日本 Creationline、台灣 SMANEX 啟動共同技術評估，以邊緣 AI 實現製造設備預知保養</h3>
-                        <div class="card-cta">
-                            Read More <span>→</span>
-                        </div>
-                    </div>
-                </a>
 
                 <!-- 卡片：Meet Taipei 2026 -->
                 <a href="https://www.meettaipei.tw/" target="_blank" class="news-card fade-up">
