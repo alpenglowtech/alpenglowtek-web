@@ -129,6 +129,24 @@
             gap: 3rem;
         }
 
+        /* 置頂新聞卡片 (pinned) */
+        .news-card.pinned { grid-column: 1 / -1; flex-direction: row; border: 1px solid rgba(47, 232, 250, 0.45); }
+        .news-card.pinned .card-img-wrap { width: 55%; flex-shrink: 0; aspect-ratio: 16/9; }
+        .news-card.pinned .card-title { font-size: 1.6rem; -webkit-line-clamp: 3; }
+        .pin-badge {
+            display: inline-flex; align-items: center; gap: 0.45rem; width: fit-content;
+            font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em;
+            color: var(--brand-blue); background: rgba(47, 232, 250, 0.15);
+            border: 1px solid rgba(47, 232, 250, 0.5); border-radius: 100px;
+            padding: 0.3rem 0.9rem; margin-bottom: 1rem;
+        }
+        @media (max-width: 900px) {
+            .news-card.pinned { flex-direction: column; }
+            .news-card.pinned .card-img-wrap { width: 100%; aspect-ratio: 16/10; }
+            .news-card.pinned .card-title { font-size: 1.4rem; }
+        }
+
+
         /* 單張卡片設計 */
         .news-card {
             background: #ffffff;
@@ -689,7 +707,7 @@
             <div class="news-grid">
 
                 <!-- 卡片：Creationline 共同技術評價 -->
-                <a href="https://prtimes.com/main/html/rd/p/000000115.000003070.html" target="_blank" class="news-card fade-up">
+                <a href="https://prtimes.com/main/html/rd/p/000000115.000003070.html" target="_blank" class="news-card pinned fade-up">
                     <div class="card-img-wrap">
                         <img src="../../assets/img/news-creationline-2026.png" alt="臻至科技與日本 Creationline、台灣 SMANEX 啟動共同技術評估，以邊緣 AI 實現製造設備預知保養">
                     </div>
@@ -698,6 +716,7 @@
                             <span class="card-date">2026/12/23</span>
                             <span class="card-source">source: PR TIMES</span>
                         </div>
+                        <span class="pin-badge"><i class="fas fa-thumbtack"></i> 置頂・商務合作</span>
                         <h3 class="card-title">臻至科技與日本 Creationline、台灣 SMANEX 啟動共同技術評估，以邊緣 AI 實現製造設備預知保養</h3>
                         <div class="card-cta">
                             Read More <span>→</span>
